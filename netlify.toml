@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The Next.js app lives in a subdirectory of the repository.
+[build]
+  base = "premium-spiritual-dashboard-application"
+  # Install dependencies first so `next` is available even when the build runs
+  # without Netlify's automatic install step (the repo has no lockfile).
+  command = "npm install --no-audit --no-fund && npm run build"
+  publish = ".next"
+
+[build.environment]
+  # Next.js 16 requires Node.js >= 20.9.
+  NODE_VERSION = "22"
